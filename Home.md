@@ -15,8 +15,8 @@
 
 | ID | Título | Historia de Arquitectura | Escenario de Calidad |
 |:------:|:------:|:------:|:------:|
-| ASR-01 | Cotización embebida | Como socio de distribución, cuando solicite una cotización para un cliente dado que el sistema opera en horario pico, quiero obtener el precio de la cotización en tiempo real para poder continuar el proceso de venta sin generar abandono del cliente. Esto debe suceder en un tiempo máximo de p95 ≤ 250 ms y p99 ≤ 500 ms extremo a extremo. | 
-Atributo: Latencia<br>
+| ASR-01 | Cotización embebida | Como socio de distribución, cuando solicite una cotización para un cliente dado que el sistema opera en horario pico, quiero obtener el precio de la cotización en tiempo real para poder continuar el proceso de venta sin generar abandono del cliente. Esto debe suceder en un tiempo máximo de p95 ≤ 250 ms y p99 ≤ 500 ms extremo a extremo. 
+| Atributo: Latencia<br>
 Fuente: Socio de distribución<br>
 Estímulo: Solicitar una cotización<br>
 Ambiente: Operación en horario pico<br>
