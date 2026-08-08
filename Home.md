@@ -11,7 +11,7 @@
 |Guerrero Diaz|Sebastián|s.guerrero3@uniandes.edu.co|sguerrero3|
 |Villamil Avellaneda|Eduard Alonso|e.villamila@uniandes.edu.co|EduardVillamiUA|
 
-### Historias de Usuario de Arquitectura
+### Historias de Arquitectura
 
 | ID | Título | Historia de Arquitectura | Escenario de Calidad |
 |:------:|:------:|-----|------|
